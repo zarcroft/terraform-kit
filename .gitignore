@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+terraform.tfstate.backup
+backend_bootstrap/.terraform/
+# IDE
+.vscode/
+
+# OS
+.DS_Store
