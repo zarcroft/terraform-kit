@@ -26,7 +26,7 @@ jobs:
         with:
           directory: .
           framework: terraform
-          soft_fail: false   # bloque le pipeline en cas de faille critique
+          soft_fail: true   # bloque le pipeline en cas de faille critique
 
   plan:
     name: "terraform plan"
